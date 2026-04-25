@@ -1,0 +1,14 @@
+{
+  "name": "ratchet",
+  "label": "Ratchet",
+  "description": "Live ratchet-mode dashboard — watches a Git workspace for optimization progress with agent telemetry",
+  "icon": "Zap",
+  "version": "1.0.0",
+  "tab": {
+    "path": "/ratchet",
+    "position": "after:skills"
+  },
+  "slots": [],
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}
